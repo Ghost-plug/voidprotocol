@@ -1,0 +1,49 @@
+{
+  "name": "voidprotocol-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VoidProtocol — Web3 Bento-style launch page",
+
+  "scripts": {
+    /* ── Dev server: run `npm run dev` to start locally on http://localhost:5173 ── */
+    "dev": "vite",
+
+    /* ── Production build: outputs to /dist ── */
+    "build": "vite build",
+
+    /* ── Preview the production build locally before deploying ── */
+    "preview": "vite preview",
+
+    /* ── Lint your code (optional but recommended) ── */
+    "lint": "eslint src --ext .js,.jsx --report-unused-disable-directives --max-warnings 0"
+  },
+
+  "dependencies": {
+    /* Core React */
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+
+    /* Animation library — powers all scroll reveals and hover effects */
+    "framer-motion": "^11.3.8",
+
+    /* Icon pack — swap any icon by changing the import name */
+    "lucide-react": "^0.400.0"
+  },
+
+  "devDependencies": {
+    /* Vite: lightning-fast bundler/dev server */
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.3.4",
+
+    /* Tailwind CSS and its PostCSS pipeline */
+    "tailwindcss": "^3.4.6",
+    "postcss": "^8.4.40",
+    "autoprefixer": "^10.4.19",
+
+    /* ESLint for code quality */
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.3",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.7"
+  }
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!--
+      FAVICON
+      Replace the emoji favicon with a real .ico or .png file:
+        1. Add your favicon to the /public folder as favicon.ico
+        2. Change the href below to: href="/favicon.ico"
+        3. Change type to: type="image/x-icon"
+    -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬡</text></svg>" />
+
+    <!-- Ensures correct scaling on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ── SEO Meta Tags ── -->
+    <!-- TO CUSTOMISE: update all the content="" values below -->
+    <title>VoidProtocol — The Protocol That Owns Its Own Liquidity</title>
+    <meta name="description" content="VoidProtocol is a self-sovereign DeFi layer where the protocol accumulates, holds, and compounds its own liquidity — eliminating mercenary capital forever." />
+    <meta name="keywords" content="DeFi, Web3, protocol-owned liquidity, blockchain, crypto, DAO" />
+    <meta name="author" content="VoidProtocol Labs" />
+
+    <!-- ── Open Graph (controls how link previews look on Twitter, Discord, etc.) ── -->
+    <meta property="og:title" content="VoidProtocol — Own Your Liquidity" />
+    <meta property="og:description" content="A self-sovereign DeFi layer that accumulates and compounds its own liquidity." />
+    <meta property="og:type" content="website" />
+    <!--
+      Add a preview image (1200×630px recommended) to /public/og-image.png
+      then uncomment the line below:
+    -->
+    <!-- <meta property="og:image" content="/og-image.png" /> -->
+    <!-- <meta property="og:url" content="https://yourdomain.com" /> -->
+
+    <!-- ── Twitter Card ── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VoidProtocol — Own Your Liquidity" />
+    <meta name="twitter:description" content="A self-sovereign DeFi layer eliminating mercenary capital." />
+    <!-- <meta name="twitter:image" content="/og-image.png" /> -->
+    <!-- <meta name="twitter:site" content="@VoidProtocol" /> -->
+
+    <!--
+      ── Google Fonts ──
+      Loads Space Grotesk (headings) and Inter (body text).
+      The preconnect tags speed up the DNS lookup before the stylesheet loads.
+
+      TO CHANGE FONTS:
+        1. Go to https://fonts.google.com and pick your fonts
+        2. Click "Get embed code" → choose @import
+        3. Replace the <link href="..."> below with your new URL
+        4. Update fontFamily in tailwind.config.js to match
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--
+      ── Theme color ──
+      Sets the browser chrome color on mobile (address bar, status bar).
+      Match this to your background color.
+    -->
+    <meta name="theme-color" content="#09090b" />
+  </head>
+  <body>
+    <!--
+      React mounts here. Do not add content inside this div —
+      React will replace it entirely when the app loads.
+    -->
+    <div id="root"></div>
+
+    <!--
+      Vite injects the bundled JS/CSS here automatically during build.
+      In development it loads src/main.jsx directly via ES modules.
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

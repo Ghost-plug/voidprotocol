@@ -1,0 +1,77 @@
+/*
+ * src/index.css
+ * ─────────────────────────────────────────────
+ * Global stylesheet. Processed by PostCSS → Tailwind → Autoprefixer.
+ *
+ * The three @tailwind directives below inject Tailwind's generated CSS.
+ * Do NOT remove them — the app will lose all styling without them.
+ */
+
+/* Tailwind's base reset (similar to normalize.css) */
+@tailwind base;
+
+/* Tailwind's pre-built component classes */
+@tailwind components;
+
+/* Tailwind's utility classes (the ones you use in className="...") */
+@tailwind utilities;
+
+/*
+ * ── Global Base Overrides ──────────────────────────────────────────────────
+ * These apply on top of Tailwind's reset.
+ * Prefer Tailwind utility classes in components over adding rules here.
+ */
+
+@layer base {
+  /* Smooth scrolling for anchor links (e.g., #section) */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Remove default margins and use border-box sizing everywhere */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Custom text selection color — matches Acid Chartreuse accent */
+  /* TO CHANGE: update the background rgba to match your COLORS.accent */
+  ::selection {
+    background: rgba(204, 255, 0, 0.25);
+  }
+
+  /* ── Custom Scrollbar (WebKit browsers: Chrome, Safari, Edge) ── */
+  /* TO REMOVE: delete these four rules and the default scrollbar will appear */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #09090b; /* matches COLORS.bg */
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+  }
+}
+
+/*
+ * ── Custom Utility Layer ──────────────────────────────────────────────────
+ * Add your own reusable utility classes here if needed.
+ * Example:
+ *   .text-gradient { background-clip: text; -webkit-background-clip: text; }
+ */
+@layer utilities {
+  /* Glassmorphism helper — used by bento cards */
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+}
